@@ -1,0 +1,1 @@
+A brief introduction to SkinVestigatorAI, its purpose, and the problem it aims to solve.
