@@ -1,0 +1,1 @@
+A detailed explanation of the neural network model used, including the layers and their configurations.
