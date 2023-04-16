@@ -1,0 +1,1 @@
+A description of the training procedure, hyperparameters, and optimization techniques.
