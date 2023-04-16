@@ -1,0 +1,1 @@
+An overview of the non-representative democratic voting process, including a list of potential decisions and how to participate in voting.
