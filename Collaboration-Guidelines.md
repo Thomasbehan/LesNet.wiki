@@ -1,7 +1,7 @@
 Welcome to the SkinVestigatorAI project! We're excited to have you as part of our community. To ensure a smooth and productive collaboration experience, we've outlined some guidelines that will help maintain a positive and inclusive environment for all contributors.
 
 ## Code of Conduct
-All contributors are expected to adhere to the project's [Code of Conduct](CODE_OF_CONDUCT.md). This document outlines the values and expectations for maintaining a respectful and inclusive environment. Any form of discrimination, harassment, or inappropriate behavior will not be tolerated.
+All contributors are expected to adhere to the project's [Code of Conduct](https://github.com/Thomasbehan/SkinVestigatorAI/blob/main/CODE_OF_CONDUCT.md). This document outlines the values and expectations for maintaining a respectful and inclusive environment. Any form of discrimination, harassment, or inappropriate behavior will not be tolerated.
 
 Communication Channels
 1. Issues: Use GitHub issues to report bugs, request features, or discuss improvements to the project. Make sure to search for existing issues before creating a new one to avoid duplicates.
