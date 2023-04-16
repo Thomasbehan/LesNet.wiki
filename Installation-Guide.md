@@ -1,0 +1,1 @@
+Step-by-step instructions on setting up the project environment and installing required dependencies.
