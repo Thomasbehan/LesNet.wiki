@@ -1,0 +1,1 @@
+Information on how to contribute to the project, including the code of conduct, pull request process, and issue tracking.
