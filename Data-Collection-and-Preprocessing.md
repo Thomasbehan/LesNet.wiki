@@ -1,0 +1,1 @@
+Information on how the data is collected, the dataset's structure, and preprocessing techniques applied to the images.
