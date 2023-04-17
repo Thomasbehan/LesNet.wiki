@@ -1,5 +1,3 @@
-# Model Architecture
-
 The model used in this project is a Convolutional Neural Network (CNN) for classifying skin lesion images as benign or malignant. The model is built using the Keras API and is trained using the TensorFlow backend.
 
 ## Why this Architecture is Good for Skin Cancer Detection
