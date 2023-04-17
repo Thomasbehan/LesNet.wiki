@@ -1,5 +1,3 @@
-# Installation Guide
-
 This guide will help you set up the SkinVestigatorAI project on your local machine for development and testing purposes. Follow the instructions below for either Docker-based installation or non-Docker installation.
 
 ## Running the Application with Docker and Docker Compose
