@@ -1,6 +1,6 @@
 ![GitHub stars](https://img.shields.io/github/stars/Thomasbehan/SkinVestigatorAI?style=social) ![GitHub forks](https://img.shields.io/github/forks/Thomasbehan/SkinVestigatorAI?style=social) ![GitHub issues](https://img.shields.io/github/issues/Thomasbehan/SkinVestigatorAI)
 
-Welcome to the SkinVestigatorAI project wiki! SkinVestigatorAI is an AI-powered tool designed to assist medical professionals in the early detection of skin cancer. By leveraging state-of-the-art deep learning techniques and a dataset of skin lesion images, SkinVestigatorAI is capable of classifying skin lesions as benign or malignant with high accuracy. This wiki provides an overview of the project, its components, and the underlying technology.
+Welcome to the SkinVestigatorAI wiki! SkinVestigatorAI is an AI tool designed to assist medical professionals in the early detection of skin cancer. By leveraging deep learning techniques and a dataset of skin lesion images, SkinVestigatorAI is capable of classifying skin lesions as benign or malignant with high accuracy. This wiki provides an overview of the project, its components, and the underlying technology.
 
 ## Table of Contents
 
@@ -14,19 +14,32 @@ Welcome to the SkinVestigatorAI project wiki! SkinVestigatorAI is an AI-powered 
 
 ## Mission Statement
 
-Our mission is to leverage the power of artificial intelligence to improve early detection and diagnosis of skin cancer. We believe that by providing a user-friendly, accurate, and reliable tool for medical professionals, we can help save lives and foster increased interest in using AI to solve complex medical problems.
+To leverage the power of artificial intelligence to improve early detection and diagnosis of skin cancer. We believe that by providing a user-friendly, accurate, and reliable tool for medical professionals, we can help save lives and foster increased interest in using AI to solve complex medical problems.
 
 Skin cancer is one of the most common types of cancer worldwide, and early detection is crucial for successful treatment. The SkinVestigatorAI project aims to provide a tool that can help medical professionals quickly and accurately assess skin lesions to determine whether they are benign or malignant.
 
-The project uses a deep learning model based on Convolutional Neural Networks (CNNs) to classify images of skin lesions. The model is trained on a dataset of images that have been labeled by medical professionals as benign or malignant.
-
 ## Dataset
+The DataScraper tool within this application is designed to download and preprocess skin lesion images from the ISIC Archive for use in machine learning projects. The images
+are stored in three separate directories for training, validation, and testing, featuring a total of 40,194 images. This substantial dataset aims to provide a comprehensive basis for accurate skin lesion analysis and classification.
 
-The SkinVestigatorAI model is trained on a dataset of skin lesion images, which are divided into training, validation, and testing sets. The dataset contains images of benign and malignant skin lesions, providing a balanced representation of both classes. The images are preprocessed and augmented to improve the model's performance and generalization capabilities.
+The data is organised as follows:
+- Train: 32,155 images
+- Test: 8,039 images
+
+### Data Source
+The dataset used for training the model is sourced from the International Skin Imaging Collaboration (ISIC) Archive. The ISIC Archive is a large-scale resource for skin image analysis, providing open access to a wide variety of images for the development and evaluation of automated diagnostic systems.
+
+For more information about the ISIC Archive and to access the data, visit [ISIC Archive](https://www.isic-archive.com).
+
+### Data Organization
+The images are organized into three folders:
+
+1. `data/train`: Contains 80% of the total images, which are used for training the model.
+2. `data/test`: Contains 20% of the total images, used for testing the model's performance during and after training.
 
 ## Model Architecture
 
-The SkinVestigatorAI model is based on a custom CNN architecture specifically designed for skin lesion classification. The architecture consists of multiple convolutional and pooling layers, followed by fully connected layers and a final classification layer. This architecture has been chosen for its effectiveness in detecting patterns and features in the images, as well as its ability to learn complex representations of the data.
+The architecture is meticulously designed to capture the intricate patterns and features of skin lesions through multiple stages of convolutional layers, each followed by max pooling to reduce spatial dimensions and dropout layers to prevent overfitting. The model's core is structured as follows:
 
 See the [Model Architecture](Model-Architecture.md) wiki page for more details on the model structure and design choices.
 
