@@ -1,6 +1,3 @@
-
-## Roadmap
-
 This development roadmap is designed to iteratively enhance capabilities, focusing on improving its accuracy, scalability, and robustness. Each model iteration (M1 through M5) represents a step forward. Here's an overview of the planned roadmap:
 
 ### M1: Proof of Concept
