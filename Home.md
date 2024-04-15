@@ -8,7 +8,7 @@ Welcome to the SkinVestigatorAI wiki! This wiki provides an overview of the proj
 2. [Dataset](#dataset)
 3. [Model Architecture](#model-architecture)
 4. [Training Process](#training-process)
-5. [Evaluation and Performance](#evaluation-and-performance)
+5. [Performance](#performance)
 
 ## Mission
 
