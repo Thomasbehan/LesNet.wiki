@@ -29,7 +29,7 @@ The images are organized into three folders:
 2. Images are placed in folders with their label as its name, for example `data/train/melanoma`
 
 ## Model
-The `SVModel` model employs a sophisticated deep learning architecture based on resnet50 but tailored for skin lesion classification. 
+The `SVModel` model employs a sophisticated deep learning architecture based on InceptionV3 but tailored for skin lesion classification. 
 
 ### Model Summary
 
