@@ -12,7 +12,7 @@ This development roadmap is designed to iteratively enhance capabilities, focusi
 
 ### M3: Expanded Dataset
 - **Objective:** Further increase the dataset size to improve the model's ability to generalize and accurately identify skin cancer from a wider variety of images.
-- **Dataset:** 69,952 images
+- **Dataset:** 102,225 images
 - **Focus:** Target substantial improvements in model performance, particularly in handling diverse and challenging cases.
 
 ### M4: Advanced Features and Security
