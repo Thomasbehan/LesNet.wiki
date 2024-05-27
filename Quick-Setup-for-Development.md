@@ -1,4 +1,4 @@
-To quickly set up SkinVestigatorAI for development, follow these steps
+To quickly set up LesNet for development, follow these steps
 (Requires Python >=3.9<=3.11):
 
 1. **Upgrade Your Packaging Tools:**
@@ -7,7 +7,7 @@ To quickly set up SkinVestigatorAI for development, follow these steps
    python -m pip install --upgrade pip setuptools
    ```
 
-2. **Install SkinVestigatorAI:**
+2. **Install LesNet:**
    In the project directory, install the project in editable mode with:
    ```bash
    python -m pip install -e .[testing]
@@ -18,5 +18,3 @@ To quickly set up SkinVestigatorAI for development, follow these steps
    ```bash
    pserve development.ini --reload
    ```
-
-
