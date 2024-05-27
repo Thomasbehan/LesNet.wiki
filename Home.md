@@ -1,6 +1,6 @@
-![GitHub stars](https://img.shields.io/github/stars/Thomasbehan/SkinVestigatorAI?style=social) ![GitHub forks](https://img.shields.io/github/forks/Thomasbehan/SkinVestigatorAI?style=social) ![GitHub issues](https://img.shields.io/github/issues/Thomasbehan/SkinVestigatorAI)
+![GitHub stars](https://img.shields.io/github/stars/Thomasbehan/LesNet?style=social) ![GitHub forks](https://img.shields.io/github/forks/Thomasbehan/LesNet?style=social) ![GitHub issues](https://img.shields.io/github/issues/Thomasbehan/LesNet)
 
-Welcome to the SkinVestigatorAI wiki! This wiki provides an overview of the project, its components, and the underlying technology.
+Welcome to the LesNet wiki! This wiki provides an overview of the project, its components, and the underlying technology.
 
 ## Table of Contents
 
