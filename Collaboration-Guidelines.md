@@ -1,7 +1,7 @@
 Below are some guidelines to ensure a smooth collaboration and productivity.
 
 ## Code of Conduct
-Please adhere to our [Code of Conduct](https://github.com/Thomasbehan/SkinVestigatorAI/blob/main/CODE_OF_CONDUCT.md), which promotes a respectful and inclusive atmosphere. Discrimination, harassment, or any inappropriate behaviour will not be tolerated.
+Please adhere to our [Code of Conduct](https://github.com/Thomasbehan/LesNet/blob/main/CODE_OF_CONDUCT.md), which promotes a respectful and inclusive atmosphere. Discrimination, harassment, or any inappropriate behaviour will not be tolerated.
 
 ## Communication Channels
 - **Issues**: Use GitHub issues for bug reports, feature requests, or discussions about potential improvements. Check for existing issues first to avoid duplicates.
@@ -23,4 +23,4 @@ Please adhere to our [Code of Conduct](https://github.com/Thomasbehan/SkinVestig
 - Ensure new changes are well-tested.
 - Keep commits focused and well-described.
 
-By following these guidelines, we can maintain a productive and welcoming environment. We're excited to see your contributions to SkinVestigatorAI!
+By following these guidelines, we can maintain a productive and welcoming environment. We're excited to see your contributions to LesNet!
